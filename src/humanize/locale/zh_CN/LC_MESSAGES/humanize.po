@@ -22,121 +22,121 @@ msgstr ""
 #, python-format
 msgctxt "0 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:85
 #, python-format
 msgctxt "1 (male)"
 msgid "%sst"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:86
 #, python-format
 msgctxt "2 (male)"
 msgid "%snd"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:87
 #, python-format
 msgctxt "3 (male)"
 msgid "%srd"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:88
 #, python-format
 msgctxt "4 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:89
 #, python-format
 msgctxt "5 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:90
 #, python-format
 msgctxt "6 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:91
 #, python-format
 msgctxt "7 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:92
 #, python-format
 msgctxt "8 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:93
 #, python-format
 msgctxt "9 (male)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:97
 #, python-format
 msgctxt "0 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:98
 #, python-format
 msgctxt "1 (female)"
 msgid "%sst"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:99
 #, python-format
 msgctxt "2 (female)"
 msgid "%snd"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:100
 #, python-format
 msgctxt "3 (female)"
 msgid "%srd"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:101
 #, python-format
 msgctxt "4 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:102
 #, python-format
 msgctxt "5 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:103
 #, python-format
 msgctxt "6 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:104
 #, python-format
 msgctxt "7 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:105
 #, python-format
 msgctxt "8 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:106
 #, python-format
 msgctxt "9 (female)"
 msgid "%sth"
-msgstr "%s第"
+msgstr "第%s"
 
 #: src/humanize/number.py:178
 #, python-format

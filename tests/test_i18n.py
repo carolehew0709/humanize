@@ -365,6 +365,10 @@ def test_langauge_codes(locale: str, expected_result: str) -> None:
         ("es_ES", 5, "female", "5ª"),
         ("it_IT", 3, "male", "3º"),
         ("it_IT", 8, "female", "8ª"),
+        ("zh_CN", 9, "male", "第9"),
+        ("zh_CN", 11, "female", "第11"),
+        ("zh_HK", 21, "male", "第21"),
+        ("zh_HK", 2, "female", "第2"),
     ],
 )
 def test_ordinal_genders(
